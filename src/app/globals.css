@@ -219,18 +219,20 @@ body {
 }
 
 /* ============================================================================
-   GPU 3D Clay Flip Profile Card (Real Photo <-> Pixel Avatar)
+   GPU 3D Clay Flip Profile Card (Pixel sleepydevv <-> Real Photo)
+   Strict locked dimensions so neither face ever overflows or expands!
    ============================================================================ */
 .flip-perspective {
-  perspective: 900px;
+  perspective: 800px;
 }
 
 .flip-card-inner {
   position: relative;
+  display: block;
   width: 100%;
   height: 100%;
   transform-style: preserve-3d;
-  transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 
@@ -238,7 +240,6 @@ body {
   transform: rotateY(180deg);
 }
 
-/* On desktop/laptop devices with hover cursor, hovering flips smoothly */
 @media (hover: hover) and (pointer: fine) {
   .flip-card-trigger:hover .flip-card-inner {
     transform: rotateY(180deg);
@@ -250,9 +251,11 @@ body {
 
 .flip-card-face {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
+  overflow: hidden;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
