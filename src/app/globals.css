@@ -1,0 +1,367 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk Variable", "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --bg-canvas: #f7faf9;
+  --bg-surface: #ffffff;
+  --teal-primary: #073d45;
+  --teal-secondary: #167c82;
+  --mint-soft: #dff5ea;
+  --pastel-green: #e9f6d9;
+  --text-muted: #71858a;
+  --border-subtle: #dfeae7;
+
+  /* Lightweight Claymorphism Lighting & Depth Tokens (Pure CSS, Zero Blur Lag) */
+  --clay-shadow-lg:
+    0 18px 38px -14px rgba(7, 61, 69, 0.11),
+    0 6px 14px -4px rgba(22, 124, 130, 0.06),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.96),
+    inset 0 -6px 14px rgba(7, 61, 69, 0.045);
+
+  --clay-shadow-md:
+    0 12px 26px -10px rgba(7, 61, 69, 0.095),
+    0 3px 8px -2px rgba(7, 61, 69, 0.04),
+    inset 0 2px 0 rgba(255, 255, 255, 0.92),
+    inset 0 -4px 10px rgba(7, 61, 69, 0.04);
+
+  --clay-shadow-sm:
+    0 6px 14px -6px rgba(7, 61, 69, 0.085),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -3px 6px rgba(7, 61, 69, 0.04);
+
+  --clay-shadow-teal:
+    0 12px 24px -8px rgba(7, 61, 69, 0.28),
+    inset 0 2px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -4px 9px rgba(3, 28, 33, 0.35);
+
+  --clay-shadow-mint:
+    0 10px 22px -8px rgba(22, 124, 130, 0.14),
+    inset 0 2px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -4px 9px rgba(22, 124, 130, 0.08);
+
+  --clay-well:
+    inset 0 2.5px 6px rgba(7, 61, 69, 0.065),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.85);
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--teal-primary);
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--teal-primary);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #dff5ea;
+  color: #073d45;
+}
+
+/* Blueprint subtle grid texture from Aten's portfolio reference */
+.bg-blueprint-grid {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(7, 61, 69, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(7, 61, 69, 0.04) 1px, transparent 1px);
+}
+
+.bg-blueprint-grid-dense {
+  background-size: 20px 20px;
+  background-image:
+    linear-gradient(to right, rgba(22, 124, 130, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 124, 130, 0.05) 1px, transparent 1px);
+}
+
+/* ============================================================================
+ * TACTILE CLAYMORPHISM SURFACES & CONTROLS (LIGHTWEIGHT PURE CSS)
+ * ============================================================================ */
+.clay-panel {
+  background-color: #ffffff;
+  border: 1.5px solid rgba(7, 61, 69, 0.085);
+  box-shadow: var(--clay-shadow-lg);
+  border-radius: 24px;
+}
+
+.clay-card {
+  background-color: #ffffff;
+  border: 1.5px solid rgba(7, 61, 69, 0.08);
+  box-shadow: var(--clay-shadow-md);
+  border-radius: 20px;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease;
+}
+
+.clay-card-interactive {
+  background-color: #ffffff;
+  border: 1.5px solid rgba(7, 61, 69, 0.085);
+  box-shadow: var(--clay-shadow-md);
+  border-radius: 20px;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms ease;
+}
+
+@media (min-width: 640px) {
+  .clay-panel {
+    border-radius: 32px;
+  }
+  .clay-card,
+  .clay-card-interactive {
+    border-radius: 26px;
+  }
+}
+
+/* Safe-area padding helper for notched iOS / Android screens */
+.safe-bottom-dock {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.clay-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(22, 124, 130, 0.32);
+  box-shadow:
+    0 20px 38px -14px rgba(7, 61, 69, 0.14),
+    0 6px 14px -4px rgba(22, 124, 130, 0.08),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.98),
+    inset 0 -5px 12px rgba(22, 124, 130, 0.055);
+}
+
+.clay-card-interactive:active {
+  transform: translateY(1px) scale(0.992);
+}
+
+.clay-mint {
+  background: linear-gradient(180deg, #eaf9f2 0%, #dff5ea 100%);
+  border: 1.5px solid rgba(22, 124, 130, 0.18);
+  box-shadow: var(--clay-shadow-mint);
+}
+
+.clay-lime {
+  background: linear-gradient(180deg, #f1fae6 0%, #e9f6d9 100%);
+  border: 1.5px solid rgba(7, 61, 69, 0.12);
+  box-shadow:
+    0 10px 22px -8px rgba(7, 61, 69, 0.1),
+    inset 0 2px 0 rgba(255, 255, 255, 0.92),
+    inset 0 -4px 9px rgba(114, 162, 74, 0.1);
+}
+
+.clay-well {
+  background-color: #f3f8f6;
+  border: 1px solid rgba(7, 61, 69, 0.075);
+  box-shadow: var(--clay-well);
+}
+
+.clay-pill {
+  border-radius: 9999px;
+  box-shadow: var(--clay-shadow-sm);
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.clay-pill:active {
+  transform: translateY(1.5px) scale(0.975);
+}
+
+.clay-btn-teal {
+  background: linear-gradient(180deg, #0b4d57 0%, #073d45 100%);
+  color: #ffffff;
+  border: 1px solid #052e35;
+  box-shadow: var(--clay-shadow-teal);
+  transition: transform 170ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 170ms ease;
+}
+
+.clay-btn-teal:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1.5px);
+}
+
+.clay-btn-teal:active {
+  transform: translateY(1.5px) scale(0.98);
+}
+
+/* Instagram gradient clay pill button matching the portfolio reference */
+.btn-instagram-gradient {
+  background: linear-gradient(95deg, #8b3ab9 0%, #d62976 52%, #f77737 100%);
+  box-shadow:
+    0 12px 24px -8px rgba(214, 41, 118, 0.32),
+    inset 0 2px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -4px 9px rgba(92, 18, 66, 0.3);
+  transition: transform 170ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 170ms ease;
+}
+
+.btn-instagram-gradient:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1.5px);
+}
+
+.btn-instagram-gradient:active {
+  transform: translateY(1.5px) scale(0.98);
+}
+
+/* Crisp pixel rendering for Aten's pixel sprite avatar */
+.pixel-avatar {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Custom accessible focus rings */
+:focus-visible {
+  outline: 2px solid #167c82;
+  outline-offset: 3px;
+}
+
+/* Hide scrollbars on horizontal category pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Lenis smooth scroll recommended helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ============================================================================
+ * SHOPIFY EDITIONS-STYLE LIGHTWEIGHT TRANSITION KEYFRAMES (GPU ONLY)
+ * ============================================================================ */
+@keyframes editionsModalBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes editionsModalPanel {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.965);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes editionsViewSwap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes editionsIrisPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.95;
+  }
+}
+
+.editions-modal-backdrop {
+  animation: editionsModalBackdrop 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.editions-modal-panel {
+  animation: editionsModalPanel 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  will-change: transform, opacity;
+}
+
+.editions-view-swap {
+  animation: editionsViewSwap 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.editions-iris-pulse {
+  animation: editionsIrisPulse 3.2s ease-in-out infinite;
+}
+
+.editions-perspective-stage {
+  perspective: 1400px;
+}
+
+.editions-chapter-sheet {
+  transform-origin: center top;
+  will-change: transform, opacity;
+}
+
+@keyframes tinkiFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes tinkiBlink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.12);
+  }
+}
+
+.tinki-bob {
+  animation: tinkiFloat 3.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.tinki-eye-blink {
+  transform-origin: center 54%;
+  animation: tinkiBlink 4.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
