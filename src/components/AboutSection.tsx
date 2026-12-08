@@ -124,12 +124,14 @@ export function AboutSection() {
           <div className="about-reveal lg:col-span-5 lg:sticky lg:top-24 space-y-5">
             <div className="clay-panel p-6 sm:p-7 space-y-5">
               <div className="flex items-center gap-4">
-                <div className="w-20 h-20 rounded-2xl clay-well border-2 border-teal-primary/80 p-2.5 flex items-center justify-center shrink-0">
-                  <img
-                    src={PROFILE_DATA.avatarUrl}
-                    alt="Aten avatar"
-                    className="w-full h-full object-contain pixel-avatar"
-                  />
+                <div className="w-20 h-20 rounded-2xl clay-card border-2 border-teal-primary/80 p-1 flex items-center justify-center shrink-0">
+                  <div className="w-full h-full rounded-xl overflow-hidden">
+                    <img
+                      src={PROFILE_DATA.avatarUrl}
+                      alt="Foto profil Aten"
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
                 </div>
                 <div>
                   <span className="font-mono text-[10px] uppercase tracking-[0.15em] px-2.5 py-0.5 rounded-full clay-lime text-teal-primary font-bold">

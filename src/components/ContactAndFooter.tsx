@@ -156,7 +156,7 @@ export function ContactAndFooter() {
                   </span>
                 </div>
 
-                <div className="w-44 h-44 mx-auto rounded-2xl clay-well p-3 flex items-center justify-center">
+                <div className="w-44 h-44 mx-auto rounded-2xl bg-white border border-line p-2.5 shadow-sm flex items-center justify-center">
                   <img
                     src={PROFILE_DATA.instagramQrUrl}
                     alt={`Instagram QR code for ${PROFILE_DATA.socials.instagram.handle}`}

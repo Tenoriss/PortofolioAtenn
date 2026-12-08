@@ -520,14 +520,16 @@ function HeroCardContent({
             </span>
           </div>
 
-          {/* Pixel Avatar Clay Frame + Greeting */}
+          {/* Developer Portrait Clay Frame + Greeting */}
           <div className="hero-stagger flex flex-col sm:flex-row sm:items-center gap-5">
-            <div className="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-[28px] clay-card border-2 border-teal-primary/85 flex items-center justify-center p-3 relative group">
-              <img
-                src={PROFILE_DATA.avatarUrl}
-                alt="Aten pixel developer avatar"
-                className="w-full h-full object-contain pixel-avatar transition-transform duration-300 group-hover:scale-105"
-              />
+            <div className="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-[28px] clay-card border-2 border-teal-primary/85 p-1.5 relative group">
+              <div className="w-full h-full rounded-[22px] overflow-hidden">
+                <img
+                  src={PROFILE_DATA.avatarUrl}
+                  alt="Foto profil Aten"
+                  className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
               <span
                 aria-hidden="true"
                 className="absolute -bottom-1.5 -right-1.5 w-5 h-5 rounded-full clay-mint border-2 border-surface flex items-center justify-center"

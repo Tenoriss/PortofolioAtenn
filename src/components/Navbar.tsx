@@ -87,11 +87,11 @@ export function Navbar({ onOpenIndexDrawer }: NavbarProps) {
             className="pointer-events-auto group flex items-center gap-2.5 bg-surface clay-pill border border-line pl-2 pr-4 py-1.5"
             aria-label="Scroll to top — Aten Portfolio"
           >
-            <span className="w-7 h-7 rounded-full clay-well flex items-center justify-center overflow-hidden">
+            <span className="w-7 h-7 rounded-full clay-well border border-teal-primary/20 flex items-center justify-center overflow-hidden shrink-0">
               <img
                 src={PROFILE_DATA.avatarUrl}
-                alt="Aten pixel avatar"
-                className="w-5 h-5 object-contain pixel-avatar"
+                alt="Foto profil Aten"
+                className="w-full h-full object-cover object-top"
               />
             </span>
             <span className="font-bold text-sm tracking-tight text-teal-primary">

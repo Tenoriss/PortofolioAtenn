@@ -312,7 +312,7 @@ export const PROFILE_DATA: ProfileData = {
       },
     },
   ],
-  avatarUrl: "/images/aten-avatar.png",
+  avatarUrl: "/images/aten-photo.webp",
   instagramQrUrl: "/images/ig-qr.png",
   socials: {
     github: {
