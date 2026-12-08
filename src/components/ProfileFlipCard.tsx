@@ -112,13 +112,13 @@ export function ProfileFlipCard({
         className={`flip-card-inner ${outerRadius}`}
         data-flipped={flipped ? "true" : "false"}
       >
-        {/* DEFAULT FRONT FACE: Original Pixel Avatar + "sleepydevv" */}
+        {/* DEFAULT FRONT FACE: Original Pixel Avatar + "sleepydev" */}
         <div
           className={`flip-card-face ${outerRadius} clay-card border-2 border-teal-primary/85 p-2 flex flex-col items-center justify-center bg-surface`}
         >
           <img
             src={PROFILE_DATA.pixelAvatarUrl}
-            alt="sleepydevv pixel developer avatar"
+            alt="sleepydev pixel developer avatar"
             width={64}
             height={64}
             className={`${pixelImgClass} object-contain pixel-avatar shrink-0`}
@@ -128,24 +128,28 @@ export function ProfileFlipCard({
               isHero ? "text-[9px]" : "text-[7.5px]"
             }`}
           >
-            sleepydevv
+            sleepydev
           </span>
         </div>
 
-        {/* FLIPPED BACK FACE: Exact Same Square Frame with Aten's Real Portrait Photo */}
+        {/* FLIPPED BACK FACE: Exact Same Square Frame with Aten's Real Portrait Photo + "Fredsa Stanlye @ Aten" */}
         <div
           className={`flip-card-face flip-card-back ${outerRadius} clay-card border-2 border-teal-primary/85 p-1.5 flex items-center justify-center bg-surface`}
         >
           <div className={`w-full h-full ${innerRadius} overflow-hidden relative`}>
             <img
               src={PROFILE_DATA.avatarUrl}
-              alt="Foto profil Aten"
+              alt="Fredsa Stanlye @ Aten"
               width={112}
               height={112}
               className="w-full h-full object-cover object-top"
             />
-            <span className="absolute bottom-1 inset-x-1 py-0.5 rounded-full bg-teal-primary/80 text-white font-mono text-[8px] font-bold leading-none tracking-wide text-center">
-              sleepydevv
+            <span
+              className={`absolute bottom-1 inset-x-1 px-1 py-0.5 rounded-md bg-teal-primary/85 text-white font-sans font-bold leading-[1.1] tracking-tight text-center ${
+                isHero ? "text-[7px] sm:text-[7.5px]" : "text-[6.2px]"
+              }`}
+            >
+              Fredsa Stanlye @ Aten
             </span>
           </div>
         </div>
