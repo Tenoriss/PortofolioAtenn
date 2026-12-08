@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { PROFILE_DATA } from "@/data/portfolioData";
 import { useSmoothScroll } from "./SmoothScrollProvider";
 import { useLanguage } from "./LanguageProvider";
+import { ProfileFlipCard } from "./ProfileFlipCard";
 import {
   ArrowDown,
   Code2,
@@ -520,23 +521,9 @@ function HeroCardContent({
             </span>
           </div>
 
-          {/* Developer Portrait Clay Frame + Greeting */}
+          {/* Developer Portrait <-> Pixel Avatar 3D Clay Flip Card + Greeting */}
           <div className="hero-stagger flex flex-col sm:flex-row sm:items-center gap-5">
-            <div className="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-[28px] clay-card border-2 border-teal-primary/85 p-1.5 relative group">
-              <div className="w-full h-full rounded-[22px] overflow-hidden">
-                <img
-                  src={PROFILE_DATA.avatarUrl}
-                  alt="Foto profil Aten"
-                  className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
-                />
-              </div>
-              <span
-                aria-hidden="true"
-                className="absolute -bottom-1.5 -right-1.5 w-5 h-5 rounded-full clay-mint border-2 border-surface flex items-center justify-center"
-              >
-                <span className="w-2 h-2 rounded-full bg-teal-secondary" />
-              </span>
-            </div>
+            <ProfileFlipCard variant="hero" />
 
             <div className="space-y-1.5">
               <h1 className="font-display text-[28px] sm:text-5xl lg:text-[50px] font-bold tracking-tight text-teal-primary leading-[1.08]">

@@ -55,6 +55,7 @@ export interface ProfileData {
     detail: BilingualText;
   }[];
   avatarUrl: string;
+  pixelAvatarUrl: string;
   instagramQrUrl: string;
   socials: {
     github: SocialProfile;
@@ -313,6 +314,7 @@ export const PROFILE_DATA: ProfileData = {
     },
   ],
   avatarUrl: "/images/aten-photo.webp",
+  pixelAvatarUrl: "/images/aten-avatar.png",
   instagramQrUrl: "/images/ig-qr.png",
   socials: {
     github: {

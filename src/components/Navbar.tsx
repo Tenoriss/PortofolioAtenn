@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { NAV_CHAPTERS, PROFILE_DATA } from "@/data/portfolioData";
 import { useSmoothScroll } from "./SmoothScrollProvider";
 import { useLanguage } from "./LanguageProvider";
+import { ProfileFlipCard } from "./ProfileFlipCard";
 import { Compass, FolderKanban, Globe, Menu, Send, X } from "lucide-react";
 
 interface NavbarProps {
@@ -87,13 +88,7 @@ export function Navbar({ onOpenIndexDrawer }: NavbarProps) {
             className="pointer-events-auto group flex items-center gap-2.5 bg-surface clay-pill border border-line pl-2 pr-4 py-1.5"
             aria-label="Scroll to top — Aten Portfolio"
           >
-            <span className="w-7 h-7 rounded-full clay-well border border-teal-primary/20 flex items-center justify-center overflow-hidden shrink-0">
-              <img
-                src={PROFILE_DATA.avatarUrl}
-                alt="Foto profil Aten"
-                className="w-full h-full object-cover object-top"
-              />
-            </span>
+            <ProfileFlipCard variant="navbar" />
             <span className="font-bold text-sm tracking-tight text-teal-primary">
               Aten
             </span>
