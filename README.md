@@ -9,7 +9,7 @@ A personal developer portfolio crafted for **Aten** (`@Tenoriss`), Information S
 - **Lightweight Claymorphism Visual System**: Pure CSS 3D clay surfaces (`.clay-panel`, `.clay-card`, `.clay-mint`, `.clay-lime`, `.clay-well`, `.clay-btn-teal`) paired with GPU-only transitions (`transform`, `opacity`, `clip-path`) for smooth 60fps performance across devices.
 - **Tinki — Interactive Clay Guide Mascot**: Custom inline Clay 3D SVG mascot (`~2 KB`) providing chapter-aware guidance with explicit **Hide Tinki / Show Tinki** controls.
 - **7-Chapter Digital Storybook Architecture**:
-  1. **Hero / Introduction** (`#hero`) — Personal pixel avatar, badges, roles, personal statement, GitHub (`@Tenoriss`), LinkedIn (`fredsa-stanlye`), Instagram (`@atennnnnnanakbaik`), Email (`fstanlye@gmail.com`), and IG QR card.
+  1. **Hero / Introduction** (`#hero`) — Personal pixel avatar, badges, roles, personal statement, GitHub (`@Tenoriss`), LinkedIn (`fredsa-stanlye`), Instagram (`@atennnnnnmautidur`), Email (`fstanlye@gmail.com`), and IG QR card.
   2. **About Aten** (`#about`) — Educational background at STIKOM Yos Sudarso Purwokerto, developer philosophy (*Build, Break, Fix & Grow*), and 7 focus areas.
   3. **Tech Stack** (`#stack`) — Filterable toolkit covering JavaScript, TypeScript, Python, React, Flutter, FastAPI, Tailwind CSS, and Figma.
   4. **Project Explorer** (`#projects`) — Switch seamlessly between **7 Curated Category Chapters** (Web Development, Mobile Development, AI Development, Education Technology, Interactive Technology, Business Systems, Data & UX) with bespoke editorial layouts and the **01–13 Blueprint Index** with instant search.
