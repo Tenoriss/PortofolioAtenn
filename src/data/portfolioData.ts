@@ -327,7 +327,7 @@ export const PROFILE_DATA: ProfileData = {
     instagram: {
       id: "instagram",
       label: "Instagram",
-      handle: "@atennnnnnanakbaik",
+      handle: "@atennnnnnmautidur",
       url: "https://www.instagram.com/atennnnnnmautidur/",
       isPlaceholder: false,
     },
