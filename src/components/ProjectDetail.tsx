@@ -8,8 +8,10 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  ExternalLink,
   Image as ImageIcon,
   Layers,
+  Play,
   UserCheck,
   X,
 } from "lucide-react";
@@ -54,6 +56,15 @@ export function ProjectDetail({
   const prevProject =
     ordered[(currentIdx - 1 + ordered.length) % ordered.length];
   const nextProject = ordered[(currentIdx + 1) % ordered.length];
+  const liveHost = project.liveUrl
+    ? (() => {
+        try {
+          return new URL(project.liveUrl).host;
+        } catch {
+          return project.liveUrl;
+        }
+      })()
+    : null;
 
   return (
     <div
@@ -110,6 +121,25 @@ export function ProjectDetail({
             <p className="text-base sm:text-lg text-teal-primary/85 leading-relaxed">
               {t(project.detail.overview)}
             </p>
+            {project.liveUrl && (
+              <div className="pt-1">
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full clay-btn-teal text-xs sm:text-sm font-semibold"
+                >
+                  <Play className="w-4 h-4 shrink-0" />
+                  <span>{lang === "id" ? "Main Sekarang" : "Play Now"}</span>
+                  {liveHost && (
+                    <span className="hidden sm:inline font-mono text-[11px] opacity-80">
+                      {liveHost}
+                    </span>
+                  )}
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              </div>
+            )}
           </div>
 
           {/* Full Uncropped Project Screenshot */}

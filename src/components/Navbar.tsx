@@ -129,7 +129,7 @@ export function Navbar({ onOpenIndexDrawer }: NavbarProps) {
             })}
           </nav>
 
-          {/* Right Controls: Bilingual Switcher (ID / EN) + All 13 Projects + Contact */}
+          {/* Right Controls: Bilingual Switcher (ID / EN) + All 14 Projects + Contact */}
           <div className="pointer-events-auto flex items-center gap-2">
             {/* Tactile Clay Language Toggle */}
             <div
@@ -171,7 +171,7 @@ export function Navbar({ onOpenIndexDrawer }: NavbarProps) {
                 className="hidden sm:inline-flex items-center gap-1.5 bg-surface clay-pill border border-line hover:border-teal-secondary/40 text-teal-primary text-xs font-semibold px-3.5 py-2"
               >
                 <FolderKanban className="w-3.5 h-3.5 text-teal-secondary" />
-                <span>{lang === "id" ? "13 Karya" : "13 Works"}</span>
+                <span>{lang === "id" ? "14 Karya" : "14 Works"}</span>
               </button>
             )}
 
@@ -282,7 +282,7 @@ export function Navbar({ onOpenIndexDrawer }: NavbarProps) {
                   className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-2xl clay-well text-xs font-bold text-teal-primary"
                 >
                   <FolderKanban className="w-3.5 h-3.5 text-teal-secondary" />
-                  <span>{lang === "id" ? "Indeks 13 Karya" : "13 Works Index"}</span>
+                  <span>{lang === "id" ? "Indeks 14 Karya" : "14 Works Index"}</span>
                 </button>
               )}
               <button

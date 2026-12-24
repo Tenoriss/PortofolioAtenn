@@ -26,7 +26,7 @@ const CATEGORY_PROJECT_ORDER: Record<ProjectCategoryId, string[]> = {
   "mobile-development": ["mamyukk"],
   "ai-development": ["axonai", "synapse-ai-studio"],
   "education-technology": ["karsa", "code-quest-kids"],
-  "interactive-technology": ["nexoraland"],
+  "interactive-technology": ["nexoraland", "tenggat-80k"],
   "business-systems": ["agrinusa", "nirvaumkm"],
   "data-ux": ["facesmart-attendance", "ui-ux-pulse"],
 };
@@ -179,14 +179,14 @@ export function ProjectExplorer({
               </span>
               <span>
                 {lang === "id"
-                  ? "EKSPLORER KARYA · 13 PROYEK PILIHAN"
-                  : "PROJECT EXPLORER · 13 SELECTED WORKS"}
+                  ? "EKSPLORER KARYA · 14 PROYEK PILIHAN"
+                  : "PROJECT EXPLORER · 14 SELECTED WORKS"}
               </span>
             </div>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-teal-primary leading-[1.08]">
               {lang === "id"
-                ? "Tujuh bidang keahlian. Tiga belas karya nyata."
-                : "Seven disciplines. Thirteen hands-on creations."}
+                ? "Tujuh bidang keahlian. Empat belas karya nyata."
+                : "Seven disciplines. Fourteen hands-on creations."}
             </h2>
             <p className="text-sm sm:text-base text-muted leading-relaxed">
               {lang === "id" ? (
@@ -197,7 +197,7 @@ export function ProjectExplorer({
                   </strong>
                   , atau beralih ke{" "}
                   <strong className="text-teal-primary font-bold">
-                    Indeks 01–13
+                    Indeks 01–14
                   </strong>{" "}
                   untuk pencarian cepat. Klik kartu mana pun untuk membaca cerita
                   lengkapnya.
@@ -210,7 +210,7 @@ export function ProjectExplorer({
                   </strong>{" "}
                   mode, or switch to the{" "}
                   <strong className="text-teal-primary font-bold">
-                    01–13 Blueprint Index
+                    01–14 Blueprint Index
                   </strong>
                   . Click any card to inspect its full screenshot &amp; story.
                 </>
@@ -245,7 +245,7 @@ export function ProjectExplorer({
             >
               <ListOrdered className="w-3.5 h-3.5 shrink-0" />
               <span className="truncate">
-                {lang === "id" ? "Indeks 01–13" : "01–13 Index"}
+                {lang === "id" ? "Indeks 01–14" : "01–14 Index"}
               </span>
             </button>
           </div>
@@ -299,7 +299,7 @@ export function ProjectExplorer({
             })}
           </div>
         ) : (
-          /* MODE B: 01–13 BLUEPRINT ARCHIVE INDEX */
+          /* MODE B: 01–14 BLUEPRINT ARCHIVE INDEX */
           <div
             key="index-mode"
             className="editions-view-swap clay-panel p-6 sm:p-8 lg:p-10 space-y-7"
@@ -312,8 +312,8 @@ export function ProjectExplorer({
                 <div>
                   <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-teal-secondary font-bold">
                     {lang === "id"
-                      ? "KARYA TERPILIH · 01 — 13"
-                      : "SELECTED PROJECTS · 01 — 13"}
+                      ? "KARYA TERPILIH · 01 — 14"
+                      : "SELECTED PROJECTS · 01 — 14"}
                   </p>
                   <h3 className="text-xl sm:text-2xl font-bold text-teal-primary">
                     {lang === "id"
@@ -332,10 +332,10 @@ export function ProjectExplorer({
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={
                     lang === "id"
-                      ? "Cari dari 13 karya..."
-                      : "Search 13 projects..."
+                      ? "Cari dari 14 karya..."
+                      : "Search 14 projects..."
                   }
-                  aria-label="Filter 13 projects"
+                  aria-label="Filter 14 projects"
                   className="w-full pl-9 pr-4 py-2.5 rounded-full clay-well text-xs sm:text-sm text-teal-primary placeholder:text-muted focus:border-teal-secondary"
                 />
               </div>

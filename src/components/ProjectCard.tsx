@@ -4,7 +4,7 @@ import React from "react";
 import { ProjectEntry } from "@/data/portfolioData";
 import { ProjectVisual } from "./ProjectVisual";
 import { useLanguage } from "./LanguageProvider";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight, Play, Sparkles } from "lucide-react";
 
 interface ProjectCardProps {
   project: ProjectEntry;
@@ -91,9 +91,13 @@ export function ProjectCard({
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full clay-btn-teal font-mono text-[11px] font-semibold">
                 <Sparkles className="w-3 h-3 text-mint-soft" />
                 <span>
-                  {lang === "id"
-                    ? `KARYA UNGGULAN PAMERAN · #${project.indexNumber}`
-                    : `FLAGSHIP EXHIBITION · #${project.indexNumber}`}
+                  {project.featured
+                    ? lang === "id"
+                      ? `KARYA UNGGULAN PAMERAN · #${project.indexNumber}`
+                      : `FLAGSHIP EXHIBITION · #${project.indexNumber}`
+                    : lang === "id"
+                      ? `GAME INTERAKTIF · #${project.indexNumber}`
+                      : `INTERACTIVE GAME · #${project.indexNumber}`}
                 </span>
               </span>
               {project.aliases?.[0] && (
@@ -122,7 +126,7 @@ export function ProjectCard({
               ))}
             </div>
 
-            <div className="pt-2">
+            <div className="pt-2 flex flex-wrap items-center gap-2.5">
               <span className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full clay-btn-teal text-xs sm:text-sm font-semibold">
                 <span>
                   {lang === "id"
@@ -131,6 +135,18 @@ export function ProjectCard({
                 </span>
                 <ArrowUpRight className="w-4 h-4 text-mint-soft" />
               </span>
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full clay-card text-xs sm:text-sm font-semibold text-teal-primary hover:text-teal-secondary transition-colors"
+                >
+                  <Play className="w-4 h-4 text-teal-secondary" />
+                  <span>{lang === "id" ? "Main Sekarang" : "Play Now"}</span>
+                </a>
+              )}
             </div>
           </div>
 

@@ -60,7 +60,7 @@ function PortfolioStorybookContent() {
         {/* Chapter 03 — Tech Stack */}
         <TechStackSection />
 
-        {/* Chapter 04 — Project Explorer (7 Categories + 01–13 Index) */}
+        {/* Chapter 04 — Project Explorer (7 Categories + 01–14 Index) */}
         <ProjectExplorer
           onSelectProject={(project) => setSelectedProject(project)}
           externalViewMode={externalViewMode}

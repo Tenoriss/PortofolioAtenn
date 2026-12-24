@@ -16,7 +16,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Aten — Portofolio Developer Pribadi · Personal Developer Portfolio",
   description:
-    "Halo, aku Aten! Mahasiswa Sistem Informasi di STIKOM Yos Sudarso Purwokerto, Aspiring Software Engineer, AI Enthusiast, & Game Developer. Jelajahi 13 karya portofolio pilihan dalam Bahasa Indonesia & English.",
+    "Halo, aku Aten! Mahasiswa Sistem Informasi di STIKOM Yos Sudarso Purwokerto, Aspiring Software Engineer, AI Enthusiast, & Game Developer. Jelajahi 14 karya portofolio pilihan dalam Bahasa Indonesia & English.",
   icons: {
     icon: [
       { url: "/favicon.gif", type: "image/gif" },

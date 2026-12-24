@@ -652,7 +652,7 @@ function HeroCardContent({
             >
               <Sparkles className="w-3.5 h-3.5 text-teal-secondary" />
               <span>
-                {lang === "id" ? "Jelajahi 13 Karya" : "Explore 13 Works"}
+                {lang === "id" ? "Jelajahi 14 Karya" : "Explore 14 Works"}
               </span>
             </button>
           </div>
@@ -691,7 +691,7 @@ function HeroCardContent({
                   {lang === "id" ? "Koleksi Karya" : "Selected Works"}
                 </p>
                 <p className="text-lg font-bold text-teal-primary mt-0.5">
-                  {lang === "id" ? "13 Proyek" : "13 Projects"}
+                  {lang === "id" ? "14 Proyek" : "14 Projects"}
                 </p>
                 <p className="text-[11px] text-muted mt-0.5">
                   {lang === "id" ? "7 kategori keahlian" : "Across 7 domains"}
@@ -849,7 +849,7 @@ function ChapterPreludeContent({
             {lang === "id" ? "02 / EKSPLORASI" : "02 / EXPLORATION"}
           </span>
           <h3 className="text-base font-bold text-teal-primary mt-1.5">
-            {lang === "id" ? "13 Karya di 7 Bidang" : "13 Works Across 7 Domains"}
+            {lang === "id" ? "14 Karya di 7 Bidang" : "14 Works Across 7 Domains"}
           </h3>
           <p className="text-xs sm:text-sm text-teal-primary/80 mt-1.5 leading-relaxed">
             {lang === "id"

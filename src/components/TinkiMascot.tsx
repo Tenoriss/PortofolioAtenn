@@ -62,15 +62,15 @@ const CHAPTER_PROMPTS: Record<string, ChapterPrompt> = {
   },
   projects: {
     mood: "excited",
-    badge: { id: "BAB 04 · 13 KARYA", en: "CH 04 · 13 WORKS" },
+    badge: { id: "BAB 04 · 14 KARYA", en: "CH 04 · 14 WORKS" },
     lines: [
       {
-        id: "Ada 13 karya asli di sini! Klik kartu mana pun untuk melihat tangkapan layar penuh & cerita pembuatannya.",
-        en: "There are 13 real creations here! Click any card to inspect its full screenshot & case study.",
+        id: "Ada 14 karya asli di sini! Klik kartu mana pun untuk melihat tangkapan layar penuh & cerita pembuatannya.",
+        en: "There are 14 real creations here! Click any card to inspect its full screenshot & case study.",
       },
       {
-        id: "Mau cari cepat? Kamu bisa pindah ke mode 'Indeks 01–13' di kanan atas bagian ini!",
-        en: "Want a quick overview? Switch to the '01–13 Blueprint Index' mode at the top right of this section!",
+        id: "Mau cari cepat? Kamu bisa pindah ke mode 'Indeks 01–14' di kanan atas bagian ini!",
+        en: "Want a quick overview? Switch to the '01–14 Blueprint Index' mode at the top right of this section!",
       },
     ],
   },

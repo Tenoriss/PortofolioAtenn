@@ -2,7 +2,7 @@
  * ATEN — PERSONAL DEVELOPER PORTFOLIO DATA (BILINGUAL ID / EN)
  * ============================================================
  * Complete personal identity, tech stack, 7 curated categories,
- * 13 selected projects with real screenshots, experiments, and learning journey
+ * 14 selected projects with real screenshots, experiments, and learning journey
  * supporting instant Bahasa Indonesia ("id") and English ("en") switching.
  */
 
@@ -110,7 +110,7 @@ export type ImageOrientation = "landscape" | "portrait" | "panoramic";
 
 export interface ProjectEntry {
   id: string;
-  indexNumber: string; // "01" .. "13"
+  indexNumber: string; // "01" .. "14"
   title: string;
   shortTitle?: string;
   aliases?: string[];
@@ -118,6 +118,7 @@ export interface ProjectEntry {
   categoryLabel: BilingualText;
   summary: BilingualText;
   featured?: boolean;
+  liveUrl?: string;
   imageUrl: string;
   imageOrientation: ImageOrientation;
   detail: {
@@ -531,12 +532,12 @@ export const PROJECT_CATEGORIES: CategoryMeta[] = [
     title: { id: "Teknologi Interaktif", en: "Interactive Technology" },
     shortTitle: { id: "3D Interaktif", en: "Interactive 3D" },
     subtitle: {
-      id: "Menghubungkan dunia kepulauan 3D di browser dengan kontroler smartphone real-time.",
-      en: "Bridging 3D browser worlds with real-time Wi-Fi & USB smartphone controllers.",
+      id: "Dari petualangan pulau 3D hingga komik interaktif satir tentang target 80.000 — langsung bisa dimainkan di browser.",
+      en: "From 3D island adventures to a satirical interactive comic about the 80,000 target — playable right in the browser.",
     },
     introduction: {
-      id: "NexoraLand (NEXORA: Smart Island) menghadirkan petualangan edukasi 3D berisikan delapan bioma pulau untuk pameran kampus, yang dikendalikan langsung dari layar ponsel pemain.",
-      en: "NexoraLand (NEXORA: Smart Island) brings an exhibition-grade 3D educational archipelago of eight distinct biomes to the browser, controlled live from a player's smartphone.",
+      id: "NexoraLand (NEXORA: Smart Island) menghadirkan petualangan edukasi 3D berisikan delapan bioma pulau untuk pameran kampus, yang dikendalikan langsung dari layar ponsel pemain. Ditemani TENGGAT 80K (LAPORAN SELESAI*), komik interaktif satir 8 adegan oleh TheMaestro@Atenn tentang staf baru yang harus membuat angka 80.000 terlihat rampung — dengan satu stempel.",
+      en: "NexoraLand (NEXORA: Smart Island) brings an exhibition-grade 3D educational archipelago of eight distinct biomes to the browser, controlled live from a player's smartphone. Alongside it stands TENGGAT 80K (LAPORAN SELESAI*), a satirical 8-scene interactive comic by TheMaestro@Atenn about a new staffer who must make the 80,000 figure look complete — with a single stamp.",
     },
     accentBg: "#E3F5EB",
     accentBorder: "#B6E2CA",
@@ -1639,6 +1640,91 @@ export const PROJECTS_DATA: ProjectEntry[] = [
       screenshotCaption: {
         id: "NexoraLand (NEXORA: Smart Island) — Layar pembuka Edisi Pameran ('Jelajahi sebuah pulau kecil. Temukan bagaimana sistem informasi membentuk dunia yang luas.').",
         en: "NexoraLand (NEXORA: Smart Island) — Exhibition edition splash screen ('Explore a small island. Discover how information systems shape a vast world.').",
+      },
+    },
+  },
+  {
+    id: "tenggat-80k",
+    indexNumber: "14",
+    title: "TENGGAT 80K",
+    shortTitle: "TENGGAT 80K — Laporan Selesai*",
+    aliases: ["LAPORAN SELESAI*", "Tenggat80k"],
+    categoryId: "interactive-technology",
+    categoryLabel: { id: "Teknologi Interaktif", en: "Interactive Technology" },
+    summary: {
+      id: "Komik interaktif satir karya TheMaestro@Atenn: sebagai Kiano, ambil keputusan di 8 adegan demi membuat angka 80.000 terlihat rampung — di Laporan, di Lapangan, dan di mata Warga.",
+      en: "A satirical interactive comic by TheMaestro@Atenn: as Kiano, make decisions across 8 scenes to make the 80,000 figure look complete — in the Report, in the Field, and in the eyes of Citizens.",
+    },
+    liveUrl: "https://tenggat80k.vercel.app",
+    imageUrl: "/images/projects/14-tenggat-80k.webp",
+    imageOrientation: "landscape",
+    detail: {
+      overview: {
+        id: "TENGGAT 80K (LAPORAN SELESAI*) adalah komik interaktif satir yang bisa langsung dimainkan di browser: dua kebijakan raksasa, satu meja, satu stempel. Sebagai Kiano — staf baru di Kementerian Percepatan Segala Sesuatu — kamu diberi tugas mustahil: memastikan angka 80.000 terlihat rampung tepat waktu, dari peresmian KOPDESAJA hingga kebun sawit milik BUMAG. Setiap tanda tangan punya harga: kejar laporan hijau, atau jaga kenyataan di lapangan? Semua tokoh dan lembaga bersifat fiktif; situasinya terinspirasi pemberitaan nyata.",
+        en: "TENGGAT 80K (LAPORAN SELESAI*) is a satirical interactive comic you can play straight from the browser: two giant policies, one desk, one stamp. As Kiano — a new staffer at the Ministry of Accelerating Everything — you are handed an impossible task: making the 80,000 figure look complete on time, from the KOPDESAJA inauguration to the fields of BUMAG. Every signature has a price: chase the green report, or protect reality in the field? All characters and institutions are fictional; the situations are inspired by real news coverage.",
+      },
+      problemStatement: {
+        id: "Target raksasa sering terdengar selesai di atas kertas, padahal kenyataan di lapangan dan kepercayaan warga bisa bercerita lain — kesenjangan itu jarang dibahas dengan cara yang ringan dan mengena.",
+        en: "Mega-targets often sound finished on paper, while reality in the field and citizens' trust may tell a different story — a gap rarely explored in a way that feels light and hits home.",
+      },
+      proposedSolution: {
+        id: "Mengemas kesenjangan Laporan vs. Lapangan sebagai komik interaktif: pemain mengambil keputusan di 8 adegan, dan setiap pilihan menggeser keseimbangan antara angka di Laporan, kenyataan di Lapangan, dan kepercayaan Warga — cukup dengan satu stempel di atas meja.",
+        en: "Frame the Report-vs-Field gap as an interactive comic: players make decisions across 8 scenes, and every choice shifts the balance between the Report, reality in the Field, and citizens' trust — with a single stamp on the desk.",
+      },
+      mainFeatures: [
+        {
+          id: "8 adegan keputusan interaktif mengejar target 80.000 — dari peresmian KOPDESAJA hingga kebun sawit BUMAG",
+          en: "8 interactive decision scenes chasing the 80,000 target — from the KOPDESAJA inauguration to the BUMAG palm fields",
+        },
+        {
+          id: "Tiga tarikan kepentingan yang saling beradu di setiap pilihan: Laporan, Lapangan, dan Warga",
+          en: "Three competing pulls in every choice: the Report, the Field, and the Citizens",
+        },
+        {
+          id: "Narasi satir panel komik penuh dialog Pak Ilham & Kiano, judul 'LAPORAN SELESAI*', dan stempel 'SANGAT PENTING'",
+          en: "Satirical comic-panel storytelling with Pak Ilham & Kiano dialogue, the 'LAPORAN SELESAI*' title, and the 'SANGAT PENTING' stamp",
+        },
+        {
+          id: "Langsung bisa dimainkan dari browser, lengkap dengan trailer versi 1 sebelum mulai bertugas",
+          en: "Playable straight in the browser, complete with a version-1 trailer before your shift starts",
+        },
+      ],
+      technologies: [
+        "Interactive Comic Game",
+        "Branching Narrative",
+        "Browser Game",
+        "Satirical Storytelling",
+      ],
+      developmentProcess: [
+        {
+          step: { id: "01 · Satu Meja, Satu Stempel", en: "01 · One Desk, One Stamp" },
+          description: {
+            id: "Merancang premis satirnya: Kiano, staf baru di Kementerian Percepatan Segala Sesuatu, berhadapan langsung dengan Pak Ilham dan target mustahil 80.000.",
+            en: "Designed the satirical premise: Kiano, a new staffer at the Ministry of Accelerating Everything, facing Pak Ilham and the impossible 80,000 target head-on.",
+          },
+        },
+        {
+          step: { id: "02 · 8 Adegan, 3 Tarikan Kepentingan", en: "02 · 8 Scenes, 3 Competing Pulls" },
+          description: {
+            id: "Menyusun 8 adegan keputusan di mana angka Laporan, kondisi Lapangan, dan kepercayaan Warga terus saling menarik satu sama lain.",
+            en: "Structured 8 decision scenes where the Report figure, Field reality, and Citizens' trust keep pulling against each other.",
+          },
+        },
+        {
+          step: { id: "03 · Panel Komik yang Bisa Dimainkan", en: "03 · A Comic You Can Play" },
+          description: {
+            id: "Menghadirkan dialog bergaya komik dan cap stempel sebagai inti pengalaman — pemain ikut menandatangani jalannya cerita, bukan sekadar membacanya.",
+            en: "Brought comic-style dialogue and the rubber stamp to the center of the experience — players sign the story into motion instead of only reading it.",
+          },
+        },
+      ],
+      roleAndContributions: {
+        id: "Creator — TheMaestro@Atenn: penulis cerita & pengembang komik interaktif, dari naskah 8 adegan hingga sistem keputusan Laporan/Lapangan/Warga yang bisa dimainkan langsung di browser.",
+        en: "Creator — TheMaestro@Atenn: writer and developer of the interactive comic, from the 8-scene script to the playable Report/Field/Citizens decision system in the browser.",
+      },
+      screenshotCaption: {
+        id: "TENGGAT 80K (LAPORAN SELESAI*) — Panel pembuka: Pak Ilham menyambut Kiano di tim percepatan, TARGET 80.000 oleh TheMaestro@Atenn, dan stempel 'SANGAT PENTING'.",
+        en: "TENGGAT 80K (LAPORAN SELESAI*) — Opening panel: Pak Ilham welcomes Kiano to the acceleration team, TARGET 80.000 by TheMaestro@Atenn, and the 'SANGAT PENTING' stamp.",
       },
     },
   },
